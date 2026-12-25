@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="512" height="512" role="img" aria-labelledby="t d">
+<title id="t">Hackbot brand mark</title>
+<desc id="d">Three stacked parallelogram layers in white: the Hackbot mark from the dashboard, for dark surfaces.</desc>
+<path d="M16 3 29 8.5 16 14 3 8.5Z" fill="#ffffff"/>
+<path d="M7.2 15.6 16 20 24.8 15.6 29 17.4 16 22.4 3 17.4Z" fill="#ffffff" opacity="0.62"/>
+<path d="M7.2 23.4 16 27.8 24.8 23.4 29 25.2 16 30.2 3 25.2Z" fill="#ffffff" opacity="0.32"/>
+</svg>
