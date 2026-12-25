@@ -34,7 +34,7 @@ Hackbot is being built in the open from a working private build. This roadmap sa
 **What it delivers**
 
 - The design package: vision and principles, architecture, security and scope model, lifecycle, roadmap, FAQ, governance placeholder, licence direction and brand.
-- Branded diagrams for the architecture and lifecycle (static SVG and self-contained HTML viewers), hero, social card and brand assets.
+- Branded diagrams for the architecture and lifecycle (static PNG copies, SVG originals and self-contained HTML viewers), hero, social card and brand assets.
 - A public front page that says plainly what exists today and what does not.
 - Staged in a form that can become the repository's first commit once the destination is confirmed.
 

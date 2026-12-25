@@ -11,10 +11,10 @@ Hackbot is built from a small number of ideas with sharp boundaries between them
 ## Architecture at a glance
 
 <p align="center">
-  <a href="assets/architecture.html"><img src="assets/architecture.svg" alt="Hackbot architecture: operator surfaces feed one agent loop where the LLM brain drives typed tools through harness guardrails; application knowledge, an encrypted vault, unified auth state and failure learning persist per scope; an independent six-gate verifier decides what counts as a finding." width="100%"></a>
+  <a href="assets/architecture.html"><img src="assets/architecture.png" alt="Hackbot architecture: operator surfaces feed one agent loop where the LLM brain drives typed tools through harness guardrails; application knowledge, an encrypted vault, unified auth state and failure learning persist per scope; an independent six-gate verifier decides what counts as a finding." width="100%"></a>
 </p>
 
-<p align="center"><sub>Static diagram: <a href="assets/architecture.svg">architecture.svg</a> · Zoomable, with notes: <a href="assets/architecture.html">architecture.html</a></sub></p>
+<p align="center"><sub>Static diagram: <a href="assets/architecture.png">architecture.png</a> (<a href="assets/architecture.svg">SVG</a>) · Zoomable, with notes: <a href="assets/architecture.html">architecture.html</a></sub></p>
 
 Read the diagram from top to bottom:
 

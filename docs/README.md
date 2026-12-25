@@ -44,14 +44,14 @@ Every diagram is hand-built for this repository, follows the brand in [brand.md]
 
 | Diagram | Static (embeds in any markdown) | Interactive | Used in |
 | --- | --- | --- | --- |
-| Architecture at a glance | [architecture.svg](assets/architecture.svg) | [architecture.html](assets/architecture.html) | [Architecture § at a glance](architecture.md#architecture-at-a-glance), root README |
-| Lifecycle at a glance | [lifecycle.svg](assets/lifecycle.svg) | [lifecycle.html](assets/lifecycle.html) | [Lifecycle](lifecycle.md#lifecycle-at-a-glance), root README |
-| Hero | [hero.svg](assets/hero.svg) | - | Root README |
+| Architecture at a glance | [architecture.png](assets/architecture.png) · [architecture.svg](assets/architecture.svg) | [architecture.html](assets/architecture.html) | [Architecture § at a glance](architecture.md#architecture-at-a-glance), root README |
+| Lifecycle at a glance | [lifecycle.png](assets/lifecycle.png) · [lifecycle.svg](assets/lifecycle.svg) | [lifecycle.html](assets/lifecycle.html) | [Lifecycle](lifecycle.md#lifecycle-at-a-glance), root README |
+| Hero | [hero.png](assets/hero.png) · [hero.svg](assets/hero.svg) | - | Root README |
 | Social card | [social-card.svg](assets/social-card.svg) · [social-card.png](assets/social-card.png) (1800 × 945) | - | Open Graph / social preview (GitHub accepts PNG, not SVG) |
 | BrandMark | [brandmark.svg](assets/brandmark.svg) · [brandmark-tile.svg](assets/brandmark-tile.svg) | - | [Brand](brand.md) |
 | BrandMark + wordmark (avatar) | [brandmark-wordmark.svg](assets/brandmark-wordmark.svg) | - | Social avatars |
 
-**Viewing the interactive diagrams.** Open `docs/assets/architecture.html` or `lifecycle.html` in any modern browser - no server, no network, no build step. GitHub shows the source of an HTML file rather than running it: download the file (or clone the repository) and open it locally. Use `+`, `-` and `0` (or the toolbar buttons) to zoom; the stage scrolls when zoomed. To print, use the browser's print command: the toolbar and notes are hidden and the diagram fits the page. Prefer a static image or GitHub's rendering? Use the SVG in the column beside it - it embeds the same fonts and looks identical.
+**Viewing the interactive diagrams.** Open `docs/assets/architecture.html` or `lifecycle.html` in any modern browser - no server, no network, no build step. GitHub shows the source of an HTML file rather than running it: download the file (or clone the repository) and open it locally. Use `+`, `-` and `0` (or the toolbar buttons) to zoom; the stage scrolls when zoomed. To print, use the browser's print command: the toolbar and notes are hidden and the diagram fits the page. Prefer a static image or GitHub's rendering? Use the PNG in the column beside it - it is rasterised from the SVG at 2x with the same embedded fonts and looks identical. The SVG and HTML viewer remain downloadable originals.
 
 ## Conventions used in these docs
 
@@ -87,7 +87,7 @@ Every diagram is hand-built for this repository, follows the brand in [brand.md]
     ├── governance.md         placeholder until source release
     ├── license.md            open-core direction
     ├── brand.md              identity, palette, diagrams, voice
-    └── assets/               branded SVGs and HTML diagram viewers
+    └── assets/               branded SVGs, PNG copies and HTML diagram viewers
 ```
 
 The application source tree will be added in [Phase 1](roadmap.md#phase-1--open-source-core) and this layout will be updated with it.

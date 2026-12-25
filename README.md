@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/hero.svg" alt="Hackbot - Understand first. Test second. Prove everything." width="100%">
+  <img src="docs/assets/hero.png" alt="Hackbot - Understand first. Test second. Prove everything." width="100%">
 </p>
 
 <h1 align="center">Hackbot</h1>
@@ -77,7 +77,7 @@ Scanners are good at breadth: firing known signatures at everything on a list. H
 ```
 
 <p align="center">
-  <a href="docs/architecture.md"><img src="docs/assets/architecture.svg" alt="Hackbot architecture at a glance: one agent loop, harness guardrails, application knowledge, verification gate" width="100%"></a>
+  <a href="docs/architecture.md"><img src="docs/assets/architecture.png" alt="Hackbot architecture at a glance: one agent loop, harness guardrails, application knowledge, verification gate" width="100%"></a>
 </p>
 
 <p align="center"><sub>Zoomable diagram (HTML - download or clone to open in a browser): <a href="docs/assets/architecture.html">architecture.html</a> · <a href="docs/assets/lifecycle.html">lifecycle.html</a> · <a href="docs/architecture.md">read the architecture</a></sub></p>
@@ -93,7 +93,7 @@ Scanners are good at breadth: firing known signatures at everything on a list. H
 ## The lifecycle
 
 <p align="center">
-  <a href="docs/lifecycle.md"><img src="docs/assets/lifecycle.svg" alt="Hackbot lifecycle: Register, Authenticate, Understand, Test, Verify, Learn - one continuous loop with a persistent per-scope dossier" width="100%"></a>
+  <a href="docs/lifecycle.md"><img src="docs/assets/lifecycle.png" alt="Hackbot lifecycle: Register, Authenticate, Understand, Test, Verify, Learn - one continuous loop with a persistent per-scope dossier" width="100%"></a>
 </p>
 
 | # | Stage | What happens | What it leaves behind |
@@ -155,7 +155,7 @@ Phases are gated by exit criteria, not dates. Details, exit criteria and non-goa
 | --- | --- |
 | `README.md` | This page |
 | `docs/` | The design package: vision, architecture, security model, lifecycle, roadmap, FAQ, governance, license direction, brand |
-| `docs/assets/` | Branded SVG diagrams, interactive HTML diagram views, hero and social card, brand marks |
+| `docs/assets/` | Branded SVG diagrams with PNG copies, interactive HTML diagram views, hero and social card, brand marks |
 | `SECURITY.md` | How to report a vulnerability in Hackbot (and what is out of scope) |
 | `CONTRIBUTING.md` | Contribution status now, pointing to the governance placeholder |
 
@@ -196,7 +196,7 @@ There is no install command yet. When the source lands in Phase 1, this README w
 
 Hackbot's identity is restrained on purpose: the three-layer **BrandMark** from the product dashboard, **Sora** for display, **Inter** for interface text and **Geist Mono** for data, on a flat `#121212` dark palette with 1px hairlines. Colour is reserved for meaning: role colours say who is acting (brain, harness, tools, verifier) and verdict colours say what a finding is (verified, needs manual, rejected). No shadows, gradients or glows.
 
-Assets in `docs/assets/`: [brandmark.svg](docs/assets/brandmark.svg) · [brandmark-tile.svg](docs/assets/brandmark-tile.svg) · [brandmark-wordmark.svg](docs/assets/brandmark-wordmark.svg) · [hero.svg](docs/assets/hero.svg) · [social-card.svg](docs/assets/social-card.svg) · [social-card.png](docs/assets/social-card.png) · [architecture.html](docs/assets/architecture.html) · [lifecycle.html](docs/assets/lifecycle.html)
+Assets in `docs/assets/`: [brandmark.svg](docs/assets/brandmark.svg) · [brandmark-tile.svg](docs/assets/brandmark-tile.svg) · [brandmark-wordmark.svg](docs/assets/brandmark-wordmark.svg) · [hero.png](docs/assets/hero.png) · [hero.svg](docs/assets/hero.svg) · [architecture.png](docs/assets/architecture.png) · [architecture.svg](docs/assets/architecture.svg) · [architecture.html](docs/assets/architecture.html) · [lifecycle.png](docs/assets/lifecycle.png) · [lifecycle.svg](docs/assets/lifecycle.svg) · [lifecycle.html](docs/assets/lifecycle.html) · [social-card.svg](docs/assets/social-card.svg) · [social-card.png](docs/assets/social-card.png)
 
 Usage rules and palette values: [docs/brand.md](docs/brand.md).
 

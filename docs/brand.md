@@ -44,7 +44,7 @@ Use "autonomous", not "fully autonomous". Use "black-box" where the testing post
 
 Fallbacks, in order: for Sora and Inter, system UI sans (`ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif`); for Geist Mono, `ui-monospace, SFMono-Regular, Menlo, Consolas, monospace`.
 
-All three are open-source fonts available from Google Fonts and Fontsource. The SVG assets in this repository embed subsets of Sora, Inter and Geist Mono as WOFF2 data URIs, so they render as designed offline and in GitHub's image pipeline; the HTML diagram viewers use the same embedded fonts.
+All three are open-source fonts available from Google Fonts and Fontsource. The SVG assets in this repository embed subsets of Sora, Inter and Geist Mono as WOFF2 data URIs, so they render as designed offline; the HTML diagram viewers use the same embedded fonts. Markdown pages embed 2x PNG copies of the hero and diagrams so GitHub web and mobile render them reliably.
 
 ## Palette
 
@@ -117,28 +117,31 @@ Written and drawn Hackbot should sound like a mature engineer explaining their w
 
 | File | Size / format | Notes |
 | --- | --- | --- |
-| [`hero.svg`](assets/hero.svg) | 1440 × 360 SVG | Repository hero: mark, wordmark, tagline, three verdict pills, status line |
+| [`hero.png`](assets/hero.png) | 2880 × 720 PNG, under 1 MB | Rasterised 2x copy displayed in the root README |
+| [`hero.svg`](assets/hero.svg) | 1440 × 360 SVG | Repository hero original: mark, wordmark, tagline, three verdict pills, status line |
 | [`social-card.svg`](assets/social-card.svg) | 1200 × 630 SVG | Open Graph / social preview card |
 | [`social-card.png`](assets/social-card.png) | 1800 × 945 PNG, under 1 MB | Rasterised copy for GitHub's repository social preview, which does not accept SVG |
 | [`brandmark.svg`](assets/brandmark.svg) | 512 × 512 SVG, transparent | Mark only, white layers |
 | [`brandmark-tile.svg`](assets/brandmark-tile.svg) | 1024 × 1024 SVG | Mark on `#121212` tile |
 | [`brandmark-wordmark.svg`](assets/brandmark-wordmark.svg) | 1024 × 1024 SVG | Mark above wordmark on `#121212`; circular-crop safe |
-| [`architecture.svg`](assets/architecture.svg) | 1600 × 1170 SVG | Architecture at a glance; static, self-contained |
+| [`architecture.png`](assets/architecture.png) | 3200 × 2340 PNG, under 1 MB | Rasterised 2x copy displayed in Markdown |
+| [`architecture.svg`](assets/architecture.svg) | 1600 × 1170 SVG | Architecture at a glance; static, self-contained original |
 | [`architecture.html`](assets/architecture.html) | self-contained HTML | Zoomable architecture diagram with notes and links |
-| [`lifecycle.svg`](assets/lifecycle.svg) | 1600 × 848 SVG | Six-stage lifecycle; static, self-contained |
+| [`lifecycle.png`](assets/lifecycle.png) | 3200 × 1696 PNG, under 1 MB | Rasterised 2x copy displayed in Markdown |
+| [`lifecycle.svg`](assets/lifecycle.svg) | 1600 × 848 SVG | Six-stage lifecycle; static, self-contained original |
 | [`lifecycle.html`](assets/lifecycle.html) | self-contained HTML | Zoomable lifecycle diagram with notes and links |
 
 **Embedding in Markdown**
 
 ```html
 <p align="center">
-  <img src="docs/assets/hero.svg" alt="Hackbot - Understand first. Test second. Prove everything." width="100%">
+  <img src="docs/assets/hero.png" alt="Hackbot - Understand first. Test second. Prove everything." width="100%">
 </p>
 ```
 
-Use the SVG's `<title>` and `<desc>` from its source (or the alt text in this document) for alt text. Every diagram must have a text description nearby when it is used in a page; none of the docs rely on an image alone.
+Use the SVG's `<title>` and `<desc>` from its source (or the alt text in this document) for alt text, and embed the PNG copy in Markdown so it renders across GitHub web, mobile and other renderers. Every diagram must have a text description nearby when it is used in a page; none of the docs rely on an image alone.
 
-**Editing assets.** The SVGs are hand-built and deterministic. To change one, edit its geometry and copy directly - do not rasterise, trace or re-export through a design tool that rewrites IDs, strips title/description or embeds different fonts. After editing, render at native size and check that paragraphs still fit, no chevron collides with a card, and font embedding still covers every glyph in the new text.
+**Editing assets.** The SVGs are hand-built and deterministic. To change one, edit its geometry and copy directly - do not rasterise, trace or re-export through a design tool that rewrites IDs, strips title/description or embeds different fonts. After editing, render at native size and check that paragraphs still fit, no chevron collides with a card, and font embedding still covers every glyph in the new text. Then regenerate the 2x PNG copies from the SVGs (hero 2880 × 720, architecture 3200 × 2340, lifecycle 3200 × 1696) and keep each under 1 MB.
 
 ## What not to do
 

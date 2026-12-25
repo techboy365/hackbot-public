@@ -11,10 +11,10 @@ A Hackbot run is not a scan pipeline. It is the work a careful pentester does - 
 ## Lifecycle at a glance
 
 <p align="center">
-  <a href="assets/lifecycle.html"><img src="assets/lifecycle.svg" alt="Hackbot lifecycle: six stages - Register, Authenticate, Understand, Test, Verify and Learn - around a persistent per-scope dossier; what was learned in Learn feeds the next pass in Test." width="100%"></a>
+  <a href="assets/lifecycle.html"><img src="assets/lifecycle.png" alt="Hackbot lifecycle: six stages - Register, Authenticate, Understand, Test, Verify and Learn - around a persistent per-scope dossier; what was learned in Learn feeds the next pass in Test." width="100%"></a>
 </p>
 
-<p align="center"><sub>Static diagram: <a href="assets/lifecycle.svg">lifecycle.svg</a> · Zoomable, with notes: <a href="assets/lifecycle.html">lifecycle.html</a></sub></p>
+<p align="center"><sub>Static diagram: <a href="assets/lifecycle.png">lifecycle.png</a> (<a href="assets/lifecycle.svg">SVG</a>) · Zoomable, with notes: <a href="assets/lifecycle.html">lifecycle.html</a></sub></p>
 
 | # | Stage | Guided by | You get |
 | --- | --- | --- | --- |
