@@ -8,7 +8,7 @@ This repository is currently a **design preview**. It contains documentation, di
 
 **Do not open a public issue for a suspected vulnerability.**
 
-Use GitHub's private vulnerability reporting on this repository (the **Report a vulnerability** button under the **Security** tab once it is enabled), or contact the maintainer through the private channel listed on the repository profile. A dedicated security contact will be published before the first source release.
+Use GitHub's private vulnerability reporting on this repository - the **Report a vulnerability** button under the **Security** tab - or contact the maintainer through the private channel listed on the repository profile. A dedicated security contact will be published before the first source release.
 
 A useful report includes:
 
